@@ -1,20 +1,20 @@
 {
-  "name": "bqplot",
-  "package": "bqplot",
-  "version": "1.0.0",
-  "title": "مكتبة bqplot — مكتبة bqplot للغة APL للغة APL",
-  "description": "مكتبة bqplot للغة APL. كلمات عربية للغة APL تلف حزمة bqplot.",
-  "entry": "bqplot_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "bqplot"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "bqplot"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-bqplot"
+ "name": "bqplot",
+ "package": "bqplot",
+ "version": "1.0.0",
+ "title": "مكتبة bqplot للغة APL",
+ "description": "مكتبة bqplot للغة APL. كلمات عربية للغة APL تلف حزمة bqplot.",
+ "entry": "bqplot_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "bqplot"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "bqplot"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-bqplot"
 }
